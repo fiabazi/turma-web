@@ -1,0 +1,492 @@
+{
+ "stand": "2026-12-12T08:16:53.494Z",
+ "beitraege": [
+  {
+   "titel": "Easing power grid congestion",
+   "quelle": "Google DeepMind",
+   "was": "Das KI-Labor von Google. Hier stehen ihre neuen Modelle und Forschungsarbeiten.",
+   "rang": 1,
+   "bild": "bilder/afbed7d53134e111.webp",
+   "datum": "2026-12-11T14:59:34.000Z",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "teaser": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+  },
+  {
+   "titel": "What could AI help us discover?",
+   "quelle": "Anthropic",
+   "was": "Der Kanal des Labors hinter Claude. Meldet sich selten, dann meist zu einem neuen Modell.",
+   "rang": 1,
+   "bild": "bilder/104e55376d607e4f.jpg",
+   "datum": "2026-12-11T14:44:44.000Z",
+   "link": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "teaser": ""
+  },
+  {
+   "titel": "Lokale KI macht Tippen überflüssig",
+   "quelle": "c't 3003",
+   "was": "Auf Deutsch. Der Technikkanal von c't probiert Geraete und KI-Werkzeuge aus und sagt, was davon zu halten ist.",
+   "rang": 2,
+   "bild": "bilder/a039f252f64f2edb.jpg",
+   "datum": "2026-12-11T14:00:22.000Z",
+   "link": "https://www.youtube.com/watch?v=Nh_Onwb4ONk",
+   "teaser": ""
+  },
+  {
+   "titel": "Valkyrie is generally available",
+   "quelle": "Vals AI",
+   "was": "Misst, welches Modell in echten Aufgaben wirklich das beste ist.",
+   "rang": 2,
+   "bild": "bilder/c052104f2a53d851.jpg",
+   "datum": "2026-12-11T12:00:00.000Z",
+   "link": "https://www.vals.ai/blogs/valkyrie-ga",
+   "teaser": "Valkyrie, the evaluation platform Vals AI uses for its own research, is now generally available: run evaluations from your browser, CLI, TUI or Python SDK on the same runs."
+  },
+  {
+   "titel": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+   "quelle": "SemiAnalysis",
+   "was": "Geht Chips und Rechenzentren bis auf die Lieferkette nach -- die Hardware hinter der KI.",
+   "rang": 2,
+   "datum": "2026-12-10T02:40:53.000Z",
+   "link": "https://newsletter.semianalysis.com/p/vlsi2026",
+   "teaser": "VLSI 2026 Roundup"
+  },
+  {
+   "titel": "Pairing Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 for Better Landing Pages",
+   "quelle": "OpenRouter",
+   "was": "Eine Schnittstelle fuer alle Modelle. Schreibt ueber neue Modelle und darueber, wie man sie benutzt.",
+   "rang": 2,
+   "bild": "bilder/0557f3c6fe21190e.png",
+   "datum": "2026-12-10T00:00:00.000Z",
+   "link": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/",
+   "teaser": "When you ask one model to build a landing page, you usually get performative AI slop and generic layouts. Here is how we paired Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 inside one agent via OpenRouter MCP, the…"
+  },
+  {
+   "titel": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "quelle": "Simon Willison",
+   "was": "Probiert jedes neue Modell an echtem Code aus und schreibt auf, was dabei wirklich herauskommt.",
+   "rang": 2,
+   "bild": "bilder/df6143418c0a401c.webp",
+   "datum": "2026-12-09T04:01:29.000Z",
+   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "teaser": ""
+  },
+  {
+   "titel": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+   "quelle": "Import AI",
+   "was": "Woechentlicher Brief von Jack Clark, Mitgruender von Anthropic. Fasst neue Forschungsarbeiten zusammen und ordnet sie ein.",
+   "rang": 2,
+   "bild": "bilder/1a221194c253eae0.png",
+   "datum": "2026-12-07T14:02:45.000Z",
+   "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+   "teaser": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent…"
+  },
+  {
+   "titel": "Multiplayer Agents Everywhere you Work",
+   "quelle": "Cursor",
+   "was": "Der bekannteste KI-Editor. Was er je Fassung neu kann -- oft das, was die anderen Werkzeuge kurz danach auch koennen.",
+   "rang": 2,
+   "bild": "bilder/ddb9b865b15de7e4.png",
+   "datum": "2026-12-07T00:00:00.000Z",
+   "link": "https://cursor.com/changelog/multiplayer-slack",
+   "teaser": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing."
+  },
+  {
+   "titel": "v2.1.346",
+   "quelle": "Claude Code",
+   "was": "Was sich an Claude Code aendert -- dem Werkzeug, mit dem Turma gebaut wird. Versionshinweise, mehrmals pro Woche.",
+   "rang": 3,
+   "bild": "bilder/6cec937a1c4cf8a6.png",
+   "datum": "2026-12-11T19:54:56.000Z",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "teaser": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's…"
+  },
+  {
+   "titel": "Top Intruder alternatives for continuous vulnerability monitoring",
+   "quelle": "Aikido Security",
+   "was": "Sicherheitsluecken in Bibliotheken, die man selbst benutzt.",
+   "rang": 3,
+   "bild": "bilder/df99daf221e684f1.jpg",
+   "datum": "2026-12-10T20:56:00.000Z",
+   "link": "https://www.aikido.dev/blog/intruder-alternatives",
+   "teaser": "Compare seven Intruder alternatives for continuous vulnerability monitoring, application fix PRs, release testing, internal IT coverage, and local scanning. Category: DevSec Tools & Comparisons"
+  },
+  {
+   "titel": "v1.66.0",
+   "quelle": "Playwright",
+   "was": "Steuert einen Browser fuer Tests. Turma prueft damit seine eigene Oberflaeche.",
+   "rang": 3,
+   "bild": "bilder/ac6655f7319a8ef0.png",
+   "datum": "2026-12-10T20:33:27.000Z",
+   "link": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+   "teaser": ""
+  }
+ ],
+ "kanalbilder": {
+  "https://www.youtube.com/@elenaonoffline": "bilder/77d5e5b1765da469.jpg",
+  "https://www.youtube.com/@ct3003": "bilder/ac99a97bb520f4e7.jpg",
+  "https://www.heise.de/": "bilder/3688881ab86ea2d7.png",
+  "https://www.youtube.com/@NetworkChuck": "bilder/a562245b090cbe81.jpg",
+  "https://www.youtube.com/@LinusTechTips": "bilder/8c52ce3bc2614e90.jpg",
+  "https://www.tiktok.com/@rowancheung": "bilder/3cfcaf3f926ce4c6.jpg",
+  "https://www.youtube.com/@AndrejKarpathy": "bilder/6a387a5e6d12af27.jpg",
+  "https://www.dwarkesh.com/": "bilder/56e669fec1bb905e.jpg",
+  "https://magazine.sebastianraschka.com/": "bilder/7e55b52cdb8d5974.png",
+  "https://arstechnica.com/": "bilder/4551baa73cb5f265.png",
+  "https://world.hey.com/dhh": "bilder/ded7c956c5cc03d0.jpg"
+ },
+ "kanalvideos": {
+  "https://www.youtube.com/@elenaonoffline": {
+   "titel": "The Fed’s Most Unpopular Rate Hike?",
+   "link": "https://www.youtube.com/watch?v=73B9c87hp68",
+   "datum": "2026-12-09T16:36:04.000Z",
+   "bild": "bilder/f8c5e8bb323b863e.jpg"
+  },
+  "https://www.youtube.com/@ct3003": {
+   "titel": "Lokale KI macht Tippen überflüssig",
+   "link": "https://www.youtube.com/watch?v=Nh_Onwb4ONk",
+   "datum": "2026-12-11T14:00:22.000Z",
+   "bild": "bilder/401b50350be10d6f.jpg"
+  },
+  "https://www.youtube.com/@NetworkChuck": {
+   "titel": "Docker made a VM?? (Docker Sandboxes)",
+   "link": "https://www.youtube.com/watch?v=lOqIh3iZy6U",
+   "datum": "2026-12-05T23:16:09.000Z",
+   "bild": "bilder/940f5dde728e1603.jpg"
+  },
+  "https://www.youtube.com/@LinusTechTips": {
+   "titel": "These Tablets are Lying to You",
+   "link": "https://www.youtube.com/watch?v=uuXSg6BG2ZI",
+   "datum": "2026-12-11T17:23:33.000Z",
+   "bild": "bilder/6fa2d35796d68a74.jpg"
+  },
+  "https://www.dwarkesh.com/": {
+   "titel": "Mr. Amodei, tear down this wall",
+   "link": "https://www.youtube.com/watch?v=f-D4266zN_U",
+   "datum": "2026-12-02T19:25:15.000Z",
+   "bild": "bilder/4c853391614092a9.jpg"
+  }
+ },
+ "schlagzeilen": [
+  {
+   "titel": "GPT-6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "domain": "openai.com",
+   "datum": "2026-12-11T18:57:48.000Z",
+   "punkte": 1773,
+   "bild": "bilder/b378055c62b75f41.jpg",
+   "auszug": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "titel": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "domain": "impidev.substack.com",
+   "datum": "2026-12-11T12:28:05.000Z",
+   "punkte": 1966
+  },
+  {
+   "titel": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "domain": "hyperknot.com",
+   "datum": "2026-12-10T12:11:35.000Z",
+   "punkte": 3092,
+   "bild": "bilder/4062ed402a261388.png",
+   "auszug": "GitHub Sponsors never paid out OpenFreeMap's one-time sponsorships. Receipts show the donation booked as GitHub's fee and only the 6% fee paid out."
+  },
+  {
+   "titel": "Is your son an open source AI hacker?",
+   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "domain": "trustmebrocertificateauthority.com",
+   "datum": "2026-12-11T05:00:21.000Z",
+   "punkte": 1116,
+   "bild": "bilder/3f54bc5dfba80a3f.png",
+   "auszug": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era."
+  },
+  {
+   "titel": "OpenFace – A permanent archive for open-source AI models",
+   "link": "https://openface.co/",
+   "domain": "openface.co",
+   "datum": "2026-12-11T08:57:01.000Z",
+   "punkte": 951,
+   "bild": "bilder/cb248e65f3b550cb.png",
+   "auszug": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility."
+  },
+  {
+   "titel": "Gemini Transcribe 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "domain": "blog.google",
+   "datum": "2026-12-10T17:17:34.000Z",
+   "punkte": 582,
+   "bild": "bilder/746a1001f0c61d6a.jpg",
+   "auszug": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing."
+  },
+  {
+   "titel": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "domain": "twitter.com",
+   "datum": "2026-12-11T02:39:54.000Z",
+   "punkte": 946,
+   "bild": "bilder/be3d9a9eb7bfd131.jpg",
+   "auszug": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three…"
+  },
+  {
+   "titel": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "domain": "blog.projectnightcrawler.dev",
+   "datum": "2026-12-11T18:09:45.000Z",
+   "punkte": 562
+  },
+  {
+   "titel": "DeepSeek weighs $250B IPO, filing by February",
+   "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "domain": "reuters.com",
+   "datum": "2026-12-10T11:40:19.000Z",
+   "punkte": 814
+  },
+  {
+   "titel": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "link": "https://twitter.com/jcenters/status/2131159012800626885",
+   "domain": "twitter.com",
+   "datum": "2026-12-11T16:36:22.000Z",
+   "punkte": 441,
+   "bild": "bilder/620d8b62fe7250e9.jpg",
+   "auszug": "Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down."
+  },
+  {
+   "titel": "Qwen-SVG",
+   "link": "https://github.com/QwenLM/Qwen-SVG",
+   "domain": "github.com",
+   "datum": "2026-12-10T12:50:21.000Z",
+   "punkte": 751,
+   "bild": "bilder/c0a186b69923b5e1.png",
+   "auszug": "Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub."
+  },
+  {
+   "titel": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "domain": "twitter.com",
+   "datum": "2026-12-11T01:58:35.000Z",
+   "punkte": 524,
+   "bild": "bilder/557a3ae0537d0d76.webp",
+   "auszug": "Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (& way too prolific US olympiad author). Let's…"
+  }
+ ],
+ "rubriken": [
+  {
+   "name": "Neue Tools",
+   "tage": 60,
+   "anzahl": 8,
+   "eintraege": [
+    {
+     "titel": "Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+     "link": "https://github.com/GoogleChrome/modern-web-guidance",
+     "domain": "github.com",
+     "datum": "2026-11-10T18:01:15.000Z",
+     "punkte": 449,
+     "bild": "bilder/5949d35be8ca2d93.png",
+     "auszug": "Keep your coding agent up to date with the latest web best practices - GoogleChrome/modern-web-guidance"
+    },
+    {
+     "titel": "Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+     "link": "https://llmspeed.dev/",
+     "domain": "llmspeed.dev",
+     "datum": "2026-10-17T04:36:53.000Z",
+     "punkte": 331,
+     "bild": "bilder/6c02625541614908.png",
+     "auszug": "Pick hardware and a model, and feel the real speed of a local LLM before you buy. Simulates tokens/sec and time-to-first-token from verified benchmarks for GPUs, Macs, and more."
+    },
+    {
+     "titel": "OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+     "link": "https://github.com/ivankovic/omnidiff",
+     "domain": "github.com",
+     "datum": "2026-11-01T13:02:30.000Z",
+     "punkte": 322,
+     "bild": "bilder/353be0aff29d4514.png",
+     "auszug": "Fast, robust, accurate diffing . Contribute to ivankovic/omnidiff development by creating an account on GitHub."
+    },
+    {
+     "titel": "I wrote an entire Vim manual over 4 years",
+     "link": "https://themouseless.dev/vim/",
+     "domain": "themouseless.dev",
+     "datum": "2026-11-26T14:44:22.000Z",
+     "punkte": 315,
+     "auszug": "Have You Ever Played With Your Editor? Compose your own Vim symphony Vim was too complicated. It wasn't worth the effort to learn it. Or so I thought. I tried anyway. I could write and edit my content after a couple of…"
+    },
+    {
+     "titel": "Yogurt – Free, private, open-source alternative to Granola",
+     "link": "https://github.com/FrigadeHQ/yogurt",
+     "domain": "github.com",
+     "datum": "2026-11-11T15:33:06.000Z",
+     "punkte": 308,
+     "bild": "bilder/cf38a4a48a3240f4.png",
+     "auszug": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies. - FrigadeHQ/yogurt"
+    },
+    {
+     "titel": "ExitPath – Open-source ways out of Slack, Notion and Microsoft 365",
+     "link": "https://exitpath-ruddy.vercel.app/",
+     "domain": "exitpath-ruddy.vercel.app",
+     "datum": "2026-11-18T16:04:43.000Z",
+     "punkte": 253,
+     "bild": "bilder/888b4d412306eb20.png",
+     "auszug": "A catalog of open-source alternatives to common proprietary tools: what transfers, what does not, and how hard the move is."
+    },
+    {
+     "titel": "A GUI for polishing the text your coding agent writes",
+     "link": "https://draftmux.raine.dev/",
+     "domain": "draftmux.raine.dev",
+     "datum": "2026-12-01T11:29:50.000Z",
+     "punkte": 238,
+     "bild": "bilder/ef750b8d6d0692eb.png",
+     "auszug": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back."
+    },
+    {
+     "titel": "I've updated my Linux System Call website and API",
+     "link": "https://syscall.sh/",
+     "domain": "syscall.sh",
+     "datum": "2026-11-02T09:29:16.000Z",
+     "punkte": 238,
+     "bild": "bilder/0dd93b91f9048ef4.png",
+     "auszug": "The Linux syscall table for 38 architectures: every system call number, argument and register, with a table per architecture, from Linux 3.3 to 7.3."
+    },
+    {
+     "titel": "Tinnitus frequency finder and audio notch tool",
+     "link": "https://trynotched.com/find",
+     "domain": "trynotched.com",
+     "datum": "2026-11-18T03:40:01.000Z",
+     "punkte": 237,
+     "bild": "bilder/d22deba7d70260fe.png",
+     "auszug": "A free, guided pitch match in about four minutes. No sign-up, nothing leaves your browser."
+    },
+    {
+     "titel": "Petal, open-source CoScreen/ScreenHero finally free",
+     "link": "https://petal.live/",
+     "domain": "petal.live",
+     "datum": "2026-10-14T18:23:14.000Z",
+     "punkte": 228,
+     "bild": "bilder/84150844d53119b6.png",
+     "auszug": "Low latency, high resolution screensharing and remote control."
+    },
+    {
+     "titel": "Esp32sim – Run ESP32 firmware in the browser",
+     "link": "https://github.com/mikroverk/esp32sim",
+     "domain": "github.com",
+     "datum": "2026-10-17T13:51:08.000Z",
+     "punkte": 212,
+     "bild": "bilder/9602ea2af40c41ec.png",
+     "auszug": "Open-source ESP32 emulator. Run real firmware locally or in your browser — no hardware, no cloud, no subscription. - mikroverk/esp32sim"
+    },
+    {
+     "titel": "Device, a free open-source DAW for Mac, Windows and Linux",
+     "link": "https://devicedaw.github.io/",
+     "domain": "devicedaw.github.io",
+     "datum": "2026-11-30T19:18:14.000Z",
+     "punkte": 209,
+     "bild": "bilder/96009552264f3af2.png",
+     "auszug": "A free, open-source DAW for recording, writing, arranging and mixing music on Mac, Windows and Linux. 44 instruments and effects built in, your plugins welcome, and no subscription."
+    },
+    {
+     "titel": "Marelleo, an open-source story box I built for my kids using ESP32",
+     "link": "https://zebra.rodeo/en/blog/marelleo/",
+     "domain": "zebra.rodeo",
+     "datum": "2026-10-27T15:24:36.000Z",
+     "punkte": 195,
+     "bild": "bilder/942b8f8a978369b4.jpg",
+     "auszug": "A box that plays a story when a child puts a figurine on top. Built for my three kids by someone who knew nothing about electronics: the breadboard, the potentiometer that burned, the five enclosures and the printed…"
+    },
+    {
+     "titel": "Luciole Mono – terminal font designed for legibility",
+     "link": "https://scriptor-pro.github.io/luciole-mono/",
+     "domain": "scriptor-pro.github.io",
+     "datum": "2026-11-28T12:50:15.000Z",
+     "punkte": 190
+    }
+   ]
+  },
+  {
+   "name": "Neue Modelle",
+   "tage": 30,
+   "anzahl": 6,
+   "eintraege": [
+    {
+     "titel": "GPT-6.3 Astra",
+     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "domain": "openai.com",
+     "datum": "2026-12-11T18:57:48.000Z",
+     "punkte": 1387,
+     "bild": "bilder/b378055c62b75f41.jpg",
+     "auszug": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+     "titel": "Qwen4-35B-A3B",
+     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "domain": "huggingface.co",
+     "datum": "2026-12-04T02:12:12.000Z",
+     "punkte": 1036,
+     "bild": "bilder/5ea64c0424daa8c5.png",
+     "auszug": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face."
+    },
+    {
+     "titel": "Gemini Transcribe 1",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "domain": "blog.google",
+     "datum": "2026-12-10T17:17:34.000Z",
+     "punkte": 582,
+     "bild": "bilder/746a1001f0c61d6a.jpg",
+     "auszug": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing."
+    },
+    {
+     "titel": "GLM-5.4: Toward generalized coding with our first loop transformer",
+     "link": "https://z.ai/blog/glm-5.4",
+     "domain": "z.ai",
+     "datum": "2026-11-23T10:06:43.000Z",
+     "punkte": 1191,
+     "bild": "bilder/f8b06c824d0d76d8.jpg"
+    },
+    {
+     "titel": "GPT‑6.2 Astra and Sol",
+     "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+     "domain": "openai.com",
+     "datum": "2026-11-17T17:46:43.000Z",
+     "punkte": 1348,
+     "bild": "bilder/760578eba4facd70.png",
+     "auszug": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
+    },
+    {
+     "titel": "Gemini 4 Neon",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "domain": "blog.google",
+     "datum": "2026-11-18T21:34:07.000Z",
+     "punkte": 1072,
+     "bild": "bilder/94937997ce91c530.png",
+     "auszug": "Today, we’re introducing Gemini 4 Neon"
+    },
+    {
+     "titel": "Qwen4-Max",
+     "link": "https://qwen.ai/blog?id=qwen4-max",
+     "domain": "qwen.ai",
+     "datum": "2026-11-16T02:14:44.000Z",
+     "punkte": 884,
+     "bild": "bilder/a24f98e48f52798f.png",
+     "auszug": "我们正式发布Qwen4-Max——与你并肩工作、创作和探索的全天候AI新同事。Qwen4-Max基于Qwen4系列全新结构，拥有2.4万亿主干参数，具备原生视觉能力，支持百万token上下文窗口。Qwen4-Max以更强的专业工具运用、长程任务执行与成果交付能力，推动真实世界生产力的提升。从专业工作的深度到无限创意的广度，从3D建模与游戏开发到复杂精密的工业制造，从金融、法律、医疗到前沿科学探索——在与你的协作中，Qwen4-Max能够…"
+    },
+    {
+     "titel": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+     "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+     "domain": "openai.com",
+     "datum": "2026-11-24T21:02:22.000Z",
+     "punkte": 360,
+     "bild": "bilder/8d04592f2b994fdb.png",
+     "auszug": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+     "titel": "Gemini 4 Hydrogen",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+     "domain": "blog.google",
+     "datum": "2026-11-12T18:01:48.000Z",
+     "punkte": 576,
+     "bild": "bilder/c4b94b713fda1362.jpg",
+     "auszug": "Today, we’re introducing Gemini 4 Hydrogen, our daily driver for agentic workflows"
+    }
+   ]
+  }
+ ]
+}
